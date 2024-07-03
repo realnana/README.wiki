@@ -20,6 +20,7 @@
   </a>
 <br>
 <h2>ETC</h2>
+<b>BlockChain,AI,App,UI/UX,3D Graphics</b><br>
  <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=solidity,flutter,figma,tensorflow,threejs,c,cpp" /><br>
   </a>

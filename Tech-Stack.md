@@ -18,6 +18,11 @@
     <img src="https://skillicons.dev/icons?i=jest,firebase,supabase,postgresql,docker,kubernetes,jenkins,aws" /><br>
   </a>
 <br>
+
+<h2>Server</h2>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=rust,go" />
+  </a>
 <h2>ETC</h2>
 <b>BlockChain,AI,App,UI/UX,3D Graphics</b><br>
  <a href="https://skillicons.dev">

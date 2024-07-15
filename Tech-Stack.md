@@ -21,7 +21,7 @@
 
 <h2>Server</h2>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,go" />
+    <img src="https://skillicons.dev/icons?i=rust,nodejs" />
   </a>
 <h2>ETC</h2>
 <b>BlockChain,AI,App,UI/UX,3D Graphics</b><br>

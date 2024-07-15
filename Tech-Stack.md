@@ -14,7 +14,7 @@
 <br>
 <b>BackEnd</b><br>
 <a href="https://skillicons.dev">    
-    <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" /><br>
+    <img src="https://skillicons.dev/icons?i=express,nestjs" /><br>
     <img src="https://skillicons.dev/icons?i=jest,firebase,supabase,postgresql,docker,kubernetes,jenkins,aws" /><br>
   </a>
 <br>
